@@ -2,9 +2,13 @@ This page contains nodes from my experience getting the [safe_app_nodejs](https:
 
 ## get the repo
 
-    git clone --recursive -j8 git@github.com:maidsafe/safe_app_nodejs.git
+    git clone --recursive git@github.com:maidsafe/safe_app_nodejs.git
 
 ## Dependencies
 
 The repo depends on Rust 1.15.1 and the LTS version of node. You can get them however you want. I used nix, but you could just as easily use rustup for rust and nvm for node.
+
+## Building
+
+At the top level you just: `npm install`.
 
