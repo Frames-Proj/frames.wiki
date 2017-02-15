@@ -1,6 +1,8 @@
 This page contains nodes from my experience getting the [safe_app_nodejs](https://github.com/maidsafe/safe_app_nodejs) repo to build.
 
-## get the repo
+## Getting the repo
+
+The repo contains sub modules, so you have to do a recursive clone.
 
     git clone --recursive git@github.com:maidsafe/safe_app_nodejs.git
 
